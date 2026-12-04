@@ -23,7 +23,7 @@ Best compliments: Jeena B. George.
 - **Domain** — the placeholder `https://jithu-sandra.vercel.app` appears in `index.html` `<head>` in four places: `canonical`, `og:url`, `og:image`, `twitter:image`. Replace it with the real address. (The Share button always uses the address the guest is actually on, so it works regardless.)
 - **Exact map pins** — the *Get Directions* buttons use Google Maps search links. For exact pins, paste the links into `CONFIG.maps` in `script.js` (`betrothal`, `wedding`, `reception`).
 - **Music** — see below. The bundled track is an original placeholder; replace it with a track you are licensed to use.
-- **WhatsApp preview** — `assets/share-jithu-sandra-2027.jpg` (1200 × 630). If you ever change it, save under a *new* file name and update both image tags (apps cache previews by URL). Re-share the link after deploying.
+- **WhatsApp preview** — `assets/share-jithu-sandra-2027.jpg` (1200 × 630, the supplied artwork). If you ever change it, save under a *new* file name and update both image tags (apps cache previews by URL). Re-share the link after deploying.
 
 ## Background music
 `assets/audio/background-music.mp3` is a short, original, royalty-free instrumental loop generated for this project (the previous project's commercial song was **not** carried over because its use couldn't be verified as authorised). To use your own licensed track, replace the file (keep the name) or change the `src` of `<audio id="music">` in `index.html`.
