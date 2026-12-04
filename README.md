@@ -26,7 +26,7 @@ Best compliments: Jeena B. George.
 - **WhatsApp preview** — `assets/share-jithu-sandra-2027.jpg` (1200 × 630, the supplied artwork). If you ever change it, save under a *new* file name and update both image tags (apps cache previews by URL). Re-share the link after deploying.
 
 ## Background music
-`assets/audio/background-music.mp3` is a short, original, royalty-free instrumental loop generated for this project (the previous project's commercial song was **not** carried over because its use couldn't be verified as authorised). To use your own licensed track, replace the file (keep the name) or change the `src` of `<audio id="music">` in `index.html`.
+`assets/audio/a-thousand-years.mp3` — same song as the Christina & Derick invitation. To change it, replace the file (keep the name) or edit the `src` of `<audio id="music">` in `index.html`.
 Behaviour: starts with a smooth fade-in when the guest taps **Open Invitation** or **Skip Intro**; loops; pauses while the browser tab is in the background and resumes on return; a floating round button (bottom-right) toggles it, and the guest's choice is remembered for the tab. If the audio file is missing, the button hides itself. Settings: `CONFIG.music` (`enabled`, `volume`, `fadeMs`).
 
 ## Opening video
