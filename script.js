@@ -27,7 +27,7 @@
       calendar: {
         uid: 'betrothal-20270121',
         file: 'jithu-sandra-betrothal.ics',
-        title: 'Betrothal of Jithu & Sandra',
+        title: 'Betrothal of Jithu & Dr. Sandra',
         location: "St. Mary's Kadheeshtha Orthodox Church Auditorium, Thumpamon North, Pathanamthitta District, Kerala, India",
         description: 'Betrothal ceremony of Jithu B. George and Dr. Sandra Joemol Koshy at 11:30 AM, hosted by Mr. Biju George & Mrs. Beena Biju. Your presence and prayers are warmly invited.'
       }
@@ -39,7 +39,7 @@
       calendar: {
         uid: 'holy-matrimony-20270125',
         file: 'jithu-sandra-holy-matrimony.ics',
-        title: 'Holy Matrimony of Jithu & Sandra',
+        title: 'Holy Matrimony of Jithu & Dr. Sandra',
         location: 'Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram',
         description: 'Holy Matrimony of Jithu B. George and Dr. Sandra Joemol Koshy at 11:00 AM, to be solemnised, God willing, by H.G. Dr. Geevarghese Mar Theophilos Metropolitan (Ahmedabad & Bombay Diocese). Wedding reception follows at the Church Auditorium, Mar Beselios Gregorios Orthodox Valiyapally, Kalayapuram.'
       }
@@ -327,7 +327,7 @@
     const url = siteUrl();
     const touch = matchMedia('(pointer: coarse)').matches;
     if (touch && navigator.share) {             // phones: native sheet (WhatsApp included)
-      try { await navigator.share({ title: 'Jithu & Sandra — Wedding & Betrothal Invitation', text: shareText, url }); return; }
+      try { await navigator.share({ title: 'Jithu & Dr. Sandra — Wedding & Betrothal Invitation', text: shareText, url }); return; }
       catch (e) { if (e && e.name === 'AbortError') return; }
     }
     window.open('https://wa.me/?text=' + encodeURIComponent(shareText + '\n' + url), '_blank', 'noopener');

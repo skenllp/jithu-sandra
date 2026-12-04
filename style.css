@@ -90,7 +90,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;transform:translateZ(0
 .intro.opening .intro__ui{opacity:0;pointer-events:none}
 .intro__top{display:grid;justify-items:center;gap:.7rem;padding:max(2.4rem,calc(env(safe-area-inset-top) + 1.4rem)) 1.5rem 4.5rem;background:linear-gradient(rgba(24,3,7,.93),rgba(24,3,7,.86) 62%,rgba(24,3,7,0))}
 .intro__bottom{display:grid;justify-items:center;gap:.5rem;padding:4.5rem 1.5rem max(2rem,calc(env(safe-area-inset-bottom) + 1.2rem));background:linear-gradient(rgba(24,3,7,0),rgba(24,3,7,.72) 45%,rgba(24,3,7,.9))}
-.intro__names{font:400 clamp(2.7rem,12vw,4.2rem)/1.1 var(--script);color:var(--ivory);text-shadow:0 2px 12px rgba(0,0,0,.55)}
+.intro__names{text-align:center;font:400 clamp(2.2rem,9.5vw,3.6rem)/1.1 var(--script);color:var(--ivory);text-shadow:0 2px 12px rgba(0,0,0,.55)}
 .intro__names i{font-style:normal;color:var(--gold-l);font-size:.8em}
 .intro__sub{font:500 .68rem/1.4 var(--sans);letter-spacing:.28em;margin-right:-.28em;text-wrap:balance;text-transform:uppercase;color:var(--gold-l);text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .intro__dates{font:500 .74rem/1 var(--sans);letter-spacing:.24em;margin-right:-.24em;text-transform:uppercase;color:var(--cream);text-shadow:0 1px 6px rgba(0,0,0,.6)}
@@ -190,7 +190,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;transform:translateZ(0
 .std__md > span{font:500 max(.72rem,3.5cqw)/1 var(--serif);letter-spacing:.24em;font-variant-numeric:lining-nums;color:var(--choc)}
 .std__wd{font:500 max(.5rem,2.2cqw)/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--choc)}
 .std__mid{width:30%;height:1px;margin:3.6cqw 0;background:linear-gradient(90deg,transparent,rgba(184,155,106,.85),transparent)}
-.std__names{font:400 max(1.4rem,7cqw)/1.15 var(--script);color:var(--oxb);margin-top:4.4cqw;white-space:nowrap}
+.std__names{font:400 max(1.1rem,5.4cqw)/1.15 var(--script);color:var(--oxb);margin-top:4.4cqw;white-space:nowrap}
 .std__names i{font-style:normal;color:var(--gold-d);font-size:.8em;padding:0 .05em}
 .std__count{position:relative;width:88%;margin:1rem auto 0;padding:1.05rem .6rem .95rem;text-align:center;color:var(--oxb);display:grid;justify-items:center;gap:.85rem;isolation:isolate}
 .std__count::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--cream) url(assets/images/paper.jpg) center/cover;filter:url(#deckle);box-shadow:0 10px 22px rgba(0,0,0,.4)}
